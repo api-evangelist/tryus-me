@@ -129,7 +129,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 32.6 |
 | Access clarity | 34.0 |
 
-**Agent readiness 12.5** — agent-aware
+**Agent readiness 12.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
