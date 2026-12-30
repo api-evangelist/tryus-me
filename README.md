@@ -1,4 +1,4 @@
-# Akira Alerts guide
+# TryUs.me
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Akira Alerts guide is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tryus.me/
+TryUs.me (tryus.me) is an independent product-research and software buying-guide site, run alongside the AI Scouter YouTube channel, that publishes in-depth write-ups of business tools covering what each tool does, what it will not do, pricing reality and who it is for, with disclosed affiliate links. It also offers an agent hub with a machine-readable JSON product catalog, a semantic matchmaker endpoint, an llms.txt index and per-product agent pages. It was harvested from the MCP registry under the listing name 'Akira Alerts guide'.
+
+**Areas:** Company · Software Reviews · Buying Guides · Product Research · SaaS · AI Agents · Affiliate · Directory
+
+## TryUs.me on APIs.io
+
+Everything profiled for TryUs.me is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tryus-me/](https://apis.io/providers/tryus-me/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [TryUs.me Agent API](https://apis.io/apis/tryus-me/tryus-agent-api/) — The TryUs Agent Protocol v1.0 endpoints published on the tryus.me Agent Hub, which list them as GET /agents/catalog.json (a JSON index of every researched…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Examples (1)
+
+Example requests and responses.
+
+- [TryUs.me Matchmaker Response Example](https://apis.io/examples/tryus-me/tryus-me-matchmaker-response-example/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TryUs.me Authentication](https://apis.io/security/tryus-me/tryus-me-authentication/)
+- [TryUs.me Domain Security](https://apis.io/security/tryus-me/tryus-me-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TryUs.me Plans Pricing](https://apis.io/plans/tryus-me/tryus-me-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TryUs.me Rate Limits](https://apis.io/rate-limits/tryus-me/tryus-me-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tryus.me/)
+- [Sign up](https://tryus.me/signup-lowkey-discord)
+- [Blog](https://tryus.me/articles)
+- [Trust centre](https://tryus.me/trust)
+- [Terms of service](https://tryus.me/legal/terms)
+- [Privacy policy](https://tryus.me/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 21.4** — emerging · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 34.0 |
+
+**Agent readiness 12.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | open |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tryus-me/](https://apis.io/providers/tryus-me/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TryUs.me: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tryus-me/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
